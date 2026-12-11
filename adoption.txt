@@ -1,4 +1,4 @@
-count: 17
-yesterday: 2026-12-09
+count: 4
+yesterday: 2026-12-10
 new_yesterday: 0
 celebrate:
