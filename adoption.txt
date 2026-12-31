@@ -1,8 +1,8 @@
 count: 19
-yesterday: 2026-12-29
+yesterday: 2026-12-30
 new_yesterday: 15
 celebrate:
-- 08 orionsheep/wordlink (512★)
+- 08 orionsheep/wordlink (513★)
 - 09 zachleat/zachleat.com (204★)
 - 10 inclusivenaming/website (28★)
 - 10 tnotesjs/en-words (11★)
